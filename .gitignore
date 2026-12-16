@@ -1,0 +1,14 @@
+# Local secrets and machine-specific files
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.pfx
+*.key
+.DS_Store
+Thumbs.db
+
+# Power BI local caches
+.pbi/localSettings.json
+.pbi/cache.abf
